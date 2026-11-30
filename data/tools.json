@@ -1,7 +1,7 @@
 {
   "keyword": "best ai workflow builders for agencies",
   "title": "AI workflow builders for agency delivery and client handoff",
-  "lastChecked": "2026-11-23",
+  "lastChecked": "2026-11-30",
   "capabilityChecks": [
     {
       "key": "visualGraph",
@@ -186,11 +186,11 @@
         "selfHostedRuntime": true
       },
       "live": {
-        "stars": 211918,
-        "lastPush": "2026-11-23T18:25:41Z",
-        "latestRelease": "n8n@2.48.8",
-        "latestReleaseDate": "2026-11-23",
-        "checkedAt": "2026-11-23"
+        "stars": 212607,
+        "lastPush": "2026-11-30T19:26:49Z",
+        "latestRelease": "n8n@2.49.9",
+        "latestReleaseDate": "2026-11-30",
+        "checkedAt": "2026-11-30"
       }
     },
     {
@@ -220,11 +220,11 @@
         "selfHostedRuntime": true
       },
       "live": {
-        "stars": 55592,
+        "stars": 55604,
         "lastPush": "2026-08-13T12:38:19Z",
         "latestRelease": "flowise@3.1.4",
         "latestReleaseDate": "2026-07-29",
-        "checkedAt": "2026-11-23"
+        "checkedAt": "2026-11-30"
       }
     }
   ]
