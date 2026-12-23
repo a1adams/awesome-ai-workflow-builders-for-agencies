@@ -226,6 +226,36 @@
         "latestReleaseDate": "2026-07-29",
         "checkedAt": "2026-12-21"
       }
+    },
+    {
+      "n": 7,
+      "name": "MartLLM",
+      "tagline": "Product page in, product shots and ad video out, inside a Claude Code session.",
+      "homepage": "https://martllm.com",
+      "docs": "https://martllm.com/docs/mcp",
+      "pricing": "https://martllm.com/pricing",
+      "claudeConnection": "Hosted MCP server, OAuth on connect; `claude plugin install martllm --marketplace AL-Global-Org/martllm-claude-plugin`",
+      "restApi": true,
+      "modelSupport": "Image, video, music, speech and text tools over 340+ models; per-call price quoted before it runs",
+      "freeTier": "no",
+      "repo": "https://github.com/AL-Global-Org/martllm-claude-plugin",
+      "note": "Docs review 2026-12-23; a product page is read into JSON first, so output follows the listing rather than a fresh prompt. Prepaid from $5.",
+      "quickstart": [
+        {
+          "label": "Install the Claude Code plugin and connect once in the browser; prices work without signing in.",
+          "lang": "bash",
+          "code": "claude plugin install martllm --marketplace AL-Global-Org/martllm-claude-plugin"
+        }
+      ],
+      "moneyPage": "https://martllm.com/docs/mcp",
+      "moneyPageLabel": "MCP setup",
+      "capabilities": {
+        "visualGraph": false,
+        "restApi": true,
+        "workflowExecutionApi": true,
+        "selfHostedRuntime": false
+      },
+      "live": true
     }
   ]
 }

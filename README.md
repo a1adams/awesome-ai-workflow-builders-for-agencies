@@ -50,6 +50,7 @@ One row per tool, one column per thing people actually check before committing. 
 | **[Freepik Spaces](#4-freepik-spaces)** | Magnific hosted MCP; follow current official setup | Yes | n/a | Image and video operations; model coverage varies | n/a | n/a |
 | **[n8n](#5-n8n)** | n/a | Yes | n/a | Orchestration of connected models and services | n/a | [n8n-io/n8n](https://github.com/n8n-io/n8n), 214,852 ★, n8n@3.6.8 |
 | **[Flowise](#6-flowise)** | n/a | Yes | n/a | Orchestration of connected models and services | n/a | [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise), 55,626 ★, flowise@3.1.4 |
+| **[MartLLM](#7-martllm)** | Hosted MCP server, OAuth on connect; `claude plugin install martllm --marketplace AL-Global-Org/martllm-claude-plugin` | Yes | No | Image, video, music, speech and text tools over 340+ models; per-call price quoted before it runs | [pricing](https://martllm.com/pricing) | [https://github.com/AL-Global-Org/martllm-claude-plugin](https://github.com/https://github.com/AL-Global-Org/martllm-claude-plugin) |
 <!-- DATA-TABLE:END -->
 
 ## Capability scores
@@ -65,6 +66,7 @@ The score counts the documented capabilities a tool has, out of the checks liste
 | **[Krea AI](#3-krea-ai)** | ✅ | ✅ | ✅ | n/a | **3/4** |
 | **[n8n](#5-n8n)** | ✅ | ✅ | n/a | ✅ | **3/4** |
 | **[Freepik Spaces](#4-freepik-spaces)** | ✅ | ✅ | n/a | n/a | **2/4** |
+| **[MartLLM](#7-martllm)** | ❌ | ✅ | ✅ | ❌ | **2/4** |
 <!-- CAPABILITY-SCORES:END -->
 
 ## The tools
